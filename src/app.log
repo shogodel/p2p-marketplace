@@ -1,0 +1,195 @@
+2025-02-06 00:06:09,841 [INFO] Database tables created successfully
+2025-02-06 00:06:09,902 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 00:06:09,904 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 00:06:09,907 [INFO]  * Restarting with stat
+2025-02-06 00:06:14,148 [INFO] Database tables created successfully
+2025-02-06 00:06:14,184 [WARNING]  * Debugger is active!
+2025-02-06 00:06:14,189 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:07:06,690 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 00:07:06,696 [INFO] 127.0.0.1 - - [06/Feb/2025 00:07:06] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 00:07:06,698 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 00:07:06,704 [INFO] 127.0.0.1 - - [06/Feb/2025 00:07:06] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 00:12:18,245 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\payments.py', reloading
+2025-02-06 00:12:18,691 [INFO]  * Restarting with stat
+2025-02-06 00:13:17,722 [INFO] Database tables created successfully
+2025-02-06 00:13:17,779 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 00:13:17,780 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 00:13:17,783 [INFO]  * Restarting with stat
+2025-02-06 00:13:21,699 [INFO] Database tables created successfully
+2025-02-06 00:13:21,736 [WARNING]  * Debugger is active!
+2025-02-06 00:13:21,744 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:16:21,108 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\booking_service.py', reloading
+2025-02-06 00:16:21,526 [INFO]  * Restarting with stat
+2025-02-06 00:16:25,205 [INFO] Database tables created successfully
+2025-02-06 00:16:25,243 [WARNING]  * Debugger is active!
+2025-02-06 00:16:25,249 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:16:43,600 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\notification_service.py', reloading
+2025-02-06 00:16:44,056 [INFO]  * Restarting with stat
+2025-02-06 00:16:47,705 [INFO] Database tables created successfully
+2025-02-06 00:16:47,749 [WARNING]  * Debugger is active!
+2025-02-06 00:16:47,755 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:19:06,391 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\notification_service.py', reloading
+2025-02-06 00:19:06,990 [INFO]  * Restarting with stat
+2025-02-06 00:19:10,905 [INFO] Database tables created successfully
+2025-02-06 00:19:10,945 [WARNING]  * Debugger is active!
+2025-02-06 00:19:10,950 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:20:43,921 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\notification_service.py', reloading
+2025-02-06 00:20:44,379 [INFO]  * Restarting with stat
+2025-02-06 00:20:48,069 [INFO] Database tables created successfully
+2025-02-06 00:20:48,105 [WARNING]  * Debugger is active!
+2025-02-06 00:20:48,112 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:21:49,963 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\notification_service.py', reloading
+2025-02-06 00:21:50,376 [INFO]  * Restarting with stat
+2025-02-06 00:21:54,029 [INFO] Database tables created successfully
+2025-02-06 00:21:54,069 [WARNING]  * Debugger is active!
+2025-02-06 00:21:54,075 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:44:33,842 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\payment_service.py', reloading
+2025-02-06 00:44:34,286 [INFO]  * Restarting with stat
+2025-02-06 00:44:38,086 [INFO] Database tables created successfully
+2025-02-06 00:44:38,123 [WARNING]  * Debugger is active!
+2025-02-06 00:44:38,128 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 00:55:36,840 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\calendar_service.py', reloading
+2025-02-06 00:55:37,421 [INFO]  * Restarting with stat
+2025-02-06 00:55:42,497 [INFO] Database tables created successfully
+2025-02-06 00:55:42,536 [WARNING]  * Debugger is active!
+2025-02-06 00:55:42,543 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 19:51:27,685 [INFO] Database tables created successfully
+2025-02-06 19:51:28,517 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 19:51:28,521 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 19:51:28,555 [INFO]  * Restarting with stat
+2025-02-06 19:51:32,835 [INFO] Database tables created successfully
+2025-02-06 19:51:32,872 [WARNING]  * Debugger is active!
+2025-02-06 19:51:32,877 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:03:41,621 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\payment.py', reloading
+2025-02-06 20:03:42,092 [INFO]  * Restarting with stat
+2025-02-06 20:03:46,300 [INFO] Database tables created successfully
+2025-02-06 20:03:46,362 [WARNING]  * Debugger is active!
+2025-02-06 20:03:46,370 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:04:52,583 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\websocket_service.py', reloading
+2025-02-06 20:04:53,028 [INFO]  * Restarting with stat
+2025-02-06 20:04:56,978 [INFO] Database tables created successfully
+2025-02-06 20:04:57,040 [WARNING]  * Debugger is active!
+2025-02-06 20:04:57,045 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:06:34,034 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\payments.py', reloading
+2025-02-06 20:06:34,542 [INFO]  * Restarting with stat
+2025-02-06 20:06:38,463 [INFO] Database tables created successfully
+2025-02-06 20:06:38,504 [WARNING]  * Debugger is active!
+2025-02-06 20:06:38,509 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:18:34,224 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\payment_service.py', reloading
+2025-02-06 20:18:34,687 [INFO]  * Restarting with stat
+2025-02-06 20:18:38,888 [INFO] Database tables created successfully
+2025-02-06 20:18:38,934 [WARNING]  * Debugger is active!
+2025-02-06 20:18:38,940 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:21:17,117 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\payments.py', reloading
+2025-02-06 20:21:17,575 [INFO]  * Restarting with stat
+2025-02-06 20:21:21,833 [INFO] Database tables created successfully
+2025-02-06 20:21:21,868 [WARNING]  * Debugger is active!
+2025-02-06 20:21:21,873 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:23:31,749 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\websocket_service.py', reloading
+2025-02-06 20:23:32,233 [INFO]  * Restarting with stat
+2025-02-06 20:23:36,261 [INFO] Database tables created successfully
+2025-02-06 20:23:36,340 [WARNING]  * Debugger is active!
+2025-02-06 20:23:36,355 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:23:56,590 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\analytics_service.py', reloading
+2025-02-06 20:23:57,046 [INFO]  * Restarting with stat
+2025-02-06 20:24:01,142 [INFO] Database tables created successfully
+2025-02-06 20:24:01,183 [WARNING]  * Debugger is active!
+2025-02-06 20:24:01,188 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:24:26,659 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\search_service.py', reloading
+2025-02-06 20:24:27,124 [INFO]  * Restarting with stat
+2025-02-06 20:24:31,282 [INFO] Database tables created successfully
+2025-02-06 20:24:31,323 [WARNING]  * Debugger is active!
+2025-02-06 20:24:31,328 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:28:50,498 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\search.py', reloading
+2025-02-06 20:28:50,927 [INFO]  * Restarting with stat
+2025-02-06 20:28:54,693 [INFO] Database tables created successfully
+2025-02-06 20:28:54,730 [WARNING]  * Debugger is active!
+2025-02-06 20:28:54,736 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:29:28,975 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\search.py', reloading
+2025-02-06 20:29:29,398 [INFO]  * Restarting with stat
+2025-02-06 20:29:32,989 [INFO] Database tables created successfully
+2025-02-06 20:29:33,027 [WARNING]  * Debugger is active!
+2025-02-06 20:29:33,031 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:30:16,274 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\search_service.py', reloading
+2025-02-06 20:30:16,715 [INFO]  * Restarting with stat
+2025-02-06 20:30:20,323 [INFO] Database tables created successfully
+2025-02-06 20:30:20,361 [WARNING]  * Debugger is active!
+2025-02-06 20:30:20,366 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:30:50,329 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-06 20:30:50,760 [INFO]  * Restarting with stat
+2025-02-06 20:41:56,942 [INFO] Database tables created successfully
+2025-02-06 20:41:56,999 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 20:41:57,000 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 20:41:57,005 [INFO]  * Restarting with stat
+2025-02-06 20:42:00,692 [INFO] Database tables created successfully
+2025-02-06 20:42:00,729 [WARNING]  * Debugger is active!
+2025-02-06 20:42:00,736 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:44:56,835 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:44:56,836 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:44:56,838 [INFO] 127.0.0.1 - - [06/Feb/2025 20:44:56] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:44:56,839 [INFO] 127.0.0.1 - - [06/Feb/2025 20:44:56] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:11,798 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:11,799 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:11] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:12,105 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:12,108 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:12] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:19,565 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:19,567 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:19,568 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:19] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:19,572 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:19] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:28,711 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:28,713 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:28] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:45:29,023 [INFO] Request: OPTIONS http://localhost:5000/services
+2025-02-06 20:45:29,025 [INFO] 127.0.0.1 - - [06/Feb/2025 20:45:29] "[33mOPTIONS /services HTTP/1.1[0m" 404 -
+2025-02-06 20:52:31,295 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\service.py', reloading
+2025-02-06 20:52:31,761 [INFO]  * Restarting with stat
+2025-02-06 20:52:35,562 [INFO] Database tables created successfully
+2025-02-06 20:52:35,602 [WARNING]  * Debugger is active!
+2025-02-06 20:52:35,607 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 20:54:01,522 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\services.py', reloading
+2025-02-06 20:54:01,981 [INFO]  * Restarting with stat
+2025-02-06 20:54:06,130 [INFO] Database tables created successfully
+2025-02-06 20:54:06,182 [WARNING]  * Debugger is active!
+2025-02-06 20:54:06,188 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 21:01:55,374 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\availability.py', reloading
+2025-02-06 21:01:55,814 [INFO]  * Restarting with stat
+2025-02-06 21:02:00,867 [INFO] Database tables created successfully
+2025-02-06 21:02:00,950 [WARNING]  * Debugger is active!
+2025-02-06 21:02:00,954 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 21:03:42,279 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\services\\availability_service.py', reloading
+2025-02-06 21:03:42,698 [INFO]  * Restarting with stat
+2025-02-06 21:03:46,302 [INFO] Database tables created successfully
+2025-02-06 21:03:46,339 [WARNING]  * Debugger is active!
+2025-02-06 21:03:46,344 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 21:04:26,877 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\routes\\availability.py', reloading
+2025-02-06 21:04:27,331 [INFO]  * Restarting with stat
+2025-02-06 21:04:31,091 [INFO] Database tables created successfully
+2025-02-06 21:04:31,136 [WARNING]  * Debugger is active!
+2025-02-06 21:04:31,140 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 21:08:03,976 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\config.py', reloading
+2025-02-06 21:08:04,404 [INFO]  * Restarting with stat
+2025-02-06 21:08:08,142 [INFO] Database tables created successfully
+2025-02-06 21:08:08,180 [WARNING]  * Debugger is active!
+2025-02-06 21:08:08,185 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 21:12:10,277 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-06 21:12:10,719 [INFO]  * Restarting with stat
+2025-02-06 23:11:46,116 [INFO] Redis connection successful
+2025-02-06 23:18:04,111 [INFO] Redis connection successful
+2025-02-06 23:45:39,394 [INFO] Database tables created successfully
+2025-02-06 23:45:39,509 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 23:45:39,510 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 23:45:39,513 [INFO]  * Restarting with stat
+2025-02-06 23:45:44,785 [INFO] Database tables created successfully
+2025-02-06 23:45:44,848 [WARNING]  * Debugger is active!
+2025-02-06 23:45:44,858 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 23:48:58,080 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\utils\\rate_limiter.py', reloading
+2025-02-06 23:48:58,543 [INFO]  * Restarting with stat
+2025-02-06 23:49:03,103 [INFO] Database tables created successfully
+2025-02-06 23:49:03,211 [WARNING]  * Debugger is active!
+2025-02-06 23:49:03,224 [INFO]  * Debugger PIN: 884-527-259
+2025-02-06 23:53:50,554 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\config.py', reloading
+2025-02-06 23:53:51,008 [INFO]  * Restarting with stat

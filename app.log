@@ -1,0 +1,482 @@
+2025-02-06 21:49:19,399 [ERROR] Redis connection failed: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2025-02-06 21:49:23,474 [INFO] Database tables created successfully
+2025-02-06 21:49:23,642 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-06 21:49:23,643 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-06 21:49:23,647 [INFO]  * Restarting with stat
+2025-02-06 21:49:29,331 [ERROR] Redis connection failed: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2025-02-06 21:49:31,597 [INFO] Database tables created successfully
+2025-02-06 21:49:31,638 [WARNING]  * Debugger is active!
+2025-02-06 21:49:31,645 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 21:27:52,032 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-07 21:27:52,033 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-07 22:13:43,183 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 22:13:43,191 [ERROR] Exception on /api/auth/register [POST]
+Traceback (most recent call last):
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\app.py", line 101, in rate_limit_middleware
+        db.session.rollback()
+               ^^^^^^^^^^^^^^
+    ...<3 lines>...
+    def ratelimit_handler(error):
+    ^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\utils\rate_limiter.py", line 35, in check_limit
+    entry = RateLimitEntry.query.get(key)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_sqlalchemy\model.py", line 22, in __get__
+    return cls.query_class(
+           ~~~~~~~~~~~~~~~^
+        cls, session=cls.__fsa__.session()  # type: ignore[arg-type]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 275, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 288, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 388, in expect
+    insp._post_inspect
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1257, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2724, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2401, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4213, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4254, in _do_configure_registries
+    mapper._post_configure_properties()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2418, in _post_configure_properties
+    prop.init()
+    ~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\interfaces.py", line 589, in init
+    self.do_init()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1656, in do_init
+    self._setup_entity()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1868, in _setup_entity
+    self._clsregistry_resolve_name(argument)(),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 516, in _resolve_name
+    rval = d[token]
+           ~^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\util\_collections.py", line 345, in __missing__
+    self[key] = val = self.creator(key)
+                      ~~~~~~~~~~~~^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 463, in _access_cls
+    return _determine_container(key, decl_class_registry[key])
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 409, in _determine_container
+    value = value.attempt_get([], key)
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 219, in attempt_get
+    raise exc.InvalidRequestError(
+    ...<4 lines>...
+    )
+sqlalchemy.exc.InvalidRequestError: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-07 22:13:43,484 [ERROR] Internal error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-02-07 22:13:43,490 [INFO] 127.0.0.1 - - [07/Feb/2025 22:13:43] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 22:13:44,293 [INFO] Request: POST http://localhost:5000/api/auth/login
+2025-02-07 22:13:44,310 [ERROR] Exception on /api/auth/login [POST]
+Traceback (most recent call last):
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\app.py", line 101, in rate_limit_middleware
+        db.session.rollback()
+               ^^^^^^^^^^^^^^
+    ...<3 lines>...
+    def ratelimit_handler(error):
+    ^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\utils\rate_limiter.py", line 35, in check_limit
+    entry = RateLimitEntry.query.get(key)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_sqlalchemy\model.py", line 22, in __get__
+    return cls.query_class(
+           ~~~~~~~~~~~~~~~^
+        cls, session=cls.__fsa__.session()  # type: ignore[arg-type]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 275, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 288, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 388, in expect
+    insp._post_inspect
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1257, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2724, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2401, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4213, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4250, in _do_configure_registries
+    raise e
+sqlalchemy.exc.InvalidRequestError: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-07 22:13:44,367 [ERROR] Internal error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-02-07 22:13:44,369 [INFO] 127.0.0.1 - - [07/Feb/2025 22:13:44] "[35m[1mPOST /api/auth/login HTTP/1.1[0m" 500 -
+2025-02-07 22:15:22,517 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 22:15:22,520 [ERROR] Exception on /api/auth/register [POST]
+Traceback (most recent call last):
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\app.py", line 101, in rate_limit_middleware
+        db.session.rollback()
+               ^^^^^^^^^^^^^^
+    ...<3 lines>...
+    def ratelimit_handler(error):
+    ^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\utils\rate_limiter.py", line 35, in check_limit
+    entry = RateLimitEntry.query.get(key)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_sqlalchemy\model.py", line 22, in __get__
+    return cls.query_class(
+           ~~~~~~~~~~~~~~~^
+        cls, session=cls.__fsa__.session()  # type: ignore[arg-type]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 275, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 288, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 388, in expect
+    insp._post_inspect
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1257, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2724, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2401, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4213, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4250, in _do_configure_registries
+    raise e
+sqlalchemy.exc.InvalidRequestError: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-07 22:15:22,584 [ERROR] Internal error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-02-07 22:15:22,590 [INFO] 127.0.0.1 - - [07/Feb/2025 22:15:22] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 22:15:22,919 [INFO] Request: POST http://localhost:5000/api/auth/login
+2025-02-07 22:15:22,920 [ERROR] Exception on /api/auth/login [POST]
+Traceback (most recent call last):
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_cors\extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\app.py", line 101, in rate_limit_middleware
+        db.session.rollback()
+               ^^^^^^^^^^^^^^
+    ...<3 lines>...
+    def ratelimit_handler(error):
+    ^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\src\utils\rate_limiter.py", line 35, in check_limit
+    entry = RateLimitEntry.query.get(key)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\flask_sqlalchemy\model.py", line 22, in __get__
+    return cls.query_class(
+           ~~~~~~~~~~~~~~~^
+        cls, session=cls.__fsa__.session()  # type: ignore[arg-type]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 275, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 288, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 388, in expect
+    insp._post_inspect
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1257, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2724, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2401, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4213, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\T431S\Desktop\p2p-marketplace\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4250, in _do_configure_registries
+    raise e
+sqlalchemy.exc.InvalidRequestError: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-07 22:15:22,941 [ERROR] Internal error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-02-07 22:15:22,944 [INFO] 127.0.0.1 - - [07/Feb/2025 22:15:22] "[35m[1mPOST /api/auth/login HTTP/1.1[0m" 500 -
+2025-02-07 22:38:35,637 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-07 22:38:35,638 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-07 22:38:35,642 [INFO]  * Restarting with stat
+2025-02-07 22:38:39,740 [WARNING]  * Debugger is active!
+2025-02-07 22:38:39,747 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 22:39:12,878 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 22:39:12,964 [INFO] 127.0.0.1 - - [07/Feb/2025 22:39:12] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 22:40:30,436 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 22:40:30,481 [INFO] 127.0.0.1 - - [07/Feb/2025 22:40:30] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 22:58:13,250 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\__init__.py', reloading
+2025-02-07 22:58:13,705 [INFO]  * Restarting with stat
+2025-02-07 22:58:18,066 [WARNING]  * Debugger is active!
+2025-02-07 22:58:18,073 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:00:05,586 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user_profile.py', reloading
+2025-02-07 23:00:06,018 [INFO]  * Restarting with stat
+2025-02-07 23:00:10,315 [WARNING]  * Debugger is active!
+2025-02-07 23:00:10,321 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:00:53,309 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user.py', reloading
+2025-02-07 23:00:53,761 [INFO]  * Restarting with stat
+2025-02-07 23:00:58,059 [WARNING]  * Debugger is active!
+2025-02-07 23:00:58,065 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:01:50,981 [ERROR] Error: Directory migrations already exists and is not empty
+2025-02-07 23:03:45,557 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 23:03:45,619 [INFO] 127.0.0.1 - - [07/Feb/2025 23:03:45] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 23:11:46,313 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user_profile.py', reloading
+2025-02-07 23:11:46,803 [INFO]  * Restarting with stat
+2025-02-07 23:11:51,076 [WARNING]  * Debugger is active!
+2025-02-07 23:11:51,082 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:12:25,062 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user.py', reloading
+2025-02-07 23:12:25,490 [INFO]  * Restarting with stat
+2025-02-07 23:12:29,654 [WARNING]  * Debugger is active!
+2025-02-07 23:12:29,661 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:16:30,153 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\migrations\\env.py', reloading
+2025-02-07 23:16:31,155 [INFO]  * Restarting with stat
+2025-02-07 23:16:36,895 [WARNING]  * Debugger is active!
+2025-02-07 23:16:36,901 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:18:25,846 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 23:18:25,905 [INFO] 127.0.0.1 - - [07/Feb/2025 23:18:25] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 23:21:03,424 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-07 23:21:03,425 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-07 23:21:03,428 [INFO]  * Restarting with stat
+2025-02-07 23:21:07,556 [WARNING]  * Debugger is active!
+2025-02-07 23:21:07,563 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:23:05,381 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 23:23:05,484 [INFO] 127.0.0.1 - - [07/Feb/2025 23:23:05] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 23:24:11,814 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\__init__.py', reloading
+2025-02-07 23:24:12,297 [INFO]  * Restarting with stat
+2025-02-07 23:24:14,159 [WARNING]  * Debugger is active!
+2025-02-07 23:24:14,166 [INFO]  * Debugger PIN: 634-602-790
+2025-02-07 23:27:25,189 [INFO] 127.0.0.1 - - [07/Feb/2025 23:27:25] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 23:42:25,501 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-07 23:42:25,502 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-07 23:42:25,506 [INFO]  * Restarting with stat
+2025-02-07 23:42:29,820 [WARNING]  * Debugger is active!
+2025-02-07 23:42:29,829 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:43:04,870 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 23:43:04,908 [INFO] 127.0.0.1 - - [07/Feb/2025 23:43:04] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 500 -
+2025-02-07 23:51:06,899 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\utils\\rate_limiter.py', reloading
+2025-02-07 23:51:07,378 [INFO]  * Restarting with stat
+2025-02-07 23:51:12,009 [WARNING]  * Debugger is active!
+2025-02-07 23:51:12,015 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:51:41,649 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-07 23:51:42,144 [INFO]  * Restarting with stat
+2025-02-07 23:51:46,499 [WARNING]  * Debugger is active!
+2025-02-07 23:51:46,505 [INFO]  * Debugger PIN: 884-527-259
+2025-02-07 23:52:28,758 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-07 23:52:28,765 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-07 23:52:28,776 [INFO] 127.0.0.1 - - [07/Feb/2025 23:52:28] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 00:01:22,314 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\__init__.py', reloading
+2025-02-08 00:01:22,803 [INFO]  * Restarting with stat
+2025-02-08 00:01:27,447 [WARNING]  * Debugger is active!
+2025-02-08 00:01:27,454 [INFO]  * Debugger PIN: 634-602-790
+2025-02-08 00:02:06,330 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user.py', reloading
+2025-02-08 00:02:06,818 [INFO]  * Restarting with stat
+2025-02-08 00:02:11,100 [WARNING]  * Debugger is active!
+2025-02-08 00:02:11,107 [INFO]  * Debugger PIN: 634-602-790
+2025-02-08 00:18:25,013 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-08 00:18:25,015 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-08 00:18:25,018 [INFO]  * Restarting with stat
+2025-02-08 00:18:29,120 [WARNING]  * Debugger is active!
+2025-02-08 00:18:29,126 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:18:49,517 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-08 00:18:49,527 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Error creating backref 'user' on relationship 'User.profile': property of that name exists on mapper 'Mapper[UserProfile(user_profiles)]'
+2025-02-08 00:18:49,535 [INFO] 127.0.0.1 - - [08/Feb/2025 00:18:49] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 00:22:12,718 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user.py', reloading
+2025-02-08 00:22:13,171 [INFO]  * Restarting with stat
+2025-02-08 00:22:17,877 [WARNING]  * Debugger is active!
+2025-02-08 00:22:17,883 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:29:01,867 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user.py', reloading
+2025-02-08 00:29:02,345 [INFO]  * Restarting with stat
+2025-02-08 00:29:06,793 [WARNING]  * Debugger is active!
+2025-02-08 00:29:06,799 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:29:33,559 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\user_profile.py', reloading
+2025-02-08 00:29:33,994 [INFO]  * Restarting with stat
+2025-02-08 00:29:38,123 [WARNING]  * Debugger is active!
+2025-02-08 00:29:38,129 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:30:34,078 [ERROR] Error: Directory migrations already exists and is not empty
+2025-02-08 00:32:42,523 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-08 00:32:42,524 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-08 00:32:42,527 [INFO]  * Restarting with stat
+2025-02-08 00:32:46,484 [WARNING]  * Debugger is active!
+2025-02-08 00:32:46,490 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:33:05,173 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-08 00:33:05,175 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[User(users)]'. Original exception was: Multiple classes found for path "UserProfile" in the registry of this declarative base. Please use a fully module-qualified path.
+2025-02-08 00:33:05,177 [INFO] 127.0.0.1 - - [08/Feb/2025 00:33:05] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 00:39:50,055 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\base.py', reloading
+2025-02-08 00:39:50,507 [INFO]  * Restarting with stat
+2025-02-08 00:39:54,777 [WARNING]  * Debugger is active!
+2025-02-08 00:39:54,789 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:40:32,776 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\__init__.py', reloading
+2025-02-08 00:40:33,308 [INFO]  * Restarting with stat
+2025-02-08 00:40:58,498 [INFO]  * Restarting with stat
+2025-02-08 00:41:33,031 [INFO]  * Restarting with stat
+2025-02-08 00:42:16,748 [INFO]  * Restarting with stat
+2025-02-08 00:53:33,643 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-08 00:53:33,644 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-08 00:53:33,648 [INFO]  * Restarting with stat
+2025-02-08 00:53:37,651 [WARNING]  * Debugger is active!
+2025-02-08 00:53:37,657 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 00:54:04,548 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-08 00:54:04,582 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[Service(services)]'. Original exception was: Error creating backref 'service' on relationship 'Service.bookings': property of that name exists on mapper 'Mapper[Booking(bookings)]'
+2025-02-08 00:54:04,585 [INFO] 127.0.0.1 - - [08/Feb/2025 00:54:04] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 01:01:28,759 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\service.py', reloading
+2025-02-08 01:01:29,237 [INFO]  * Restarting with stat
+2025-02-08 01:01:33,817 [WARNING]  * Debugger is active!
+2025-02-08 01:01:33,827 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:03:04,601 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\booking.py', reloading
+2025-02-08 01:03:05,056 [INFO]  * Restarting with stat
+2025-02-08 01:03:09,676 [WARNING]  * Debugger is active!
+2025-02-08 01:03:09,683 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:05:23,571 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-08 01:05:23,572 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-08 01:05:23,576 [INFO]  * Restarting with stat
+2025-02-08 01:05:28,124 [WARNING]  * Debugger is active!
+2025-02-08 01:05:28,130 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:05:41,516 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-08 01:05:41,543 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[Service(services)]'. Original exception was: Error creating backref 'service' on relationship 'Service.reviews': property of that name exists on mapper 'Mapper[Review(reviews)]'
+2025-02-08 01:05:41,546 [INFO] 127.0.0.1 - - [08/Feb/2025 01:05:41] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 01:08:30,210 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\booking.py', reloading
+2025-02-08 01:08:30,739 [INFO]  * Restarting with stat
+2025-02-08 01:08:35,070 [WARNING]  * Debugger is active!
+2025-02-08 01:08:35,076 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:08:54,149 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\service.py', reloading
+2025-02-08 01:08:54,596 [INFO]  * Restarting with stat
+2025-02-08 01:08:58,840 [WARNING]  * Debugger is active!
+2025-02-08 01:08:58,850 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:09:32,135 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\review.py', reloading
+2025-02-08 01:09:32,614 [INFO]  * Restarting with stat
+2025-02-08 01:09:36,757 [WARNING]  * Debugger is active!
+2025-02-08 01:09:36,763 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:11:19,962 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-02-08 01:11:19,963 [INFO] [33mPress CTRL+C to quit[0m
+2025-02-08 01:11:19,967 [INFO]  * Restarting with stat
+2025-02-08 01:11:24,411 [WARNING]  * Debugger is active!
+2025-02-08 01:11:24,418 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:11:39,185 [INFO] Request: POST http://localhost:5000/api/auth/register
+2025-02-08 01:11:39,229 [ERROR] Registration error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[Service(services)]'. Original exception was: Error creating backref 'booked_service' on relationship 'Service.bookings': property of that name exists on mapper 'Mapper[Booking(bookings)]'
+2025-02-08 01:11:39,232 [INFO] 127.0.0.1 - - [08/Feb/2025 01:11:39] "[31m[1mPOST /api/auth/register HTTP/1.1[0m" 400 -
+2025-02-08 01:19:49,754 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\base.py', reloading
+2025-02-08 01:19:50,233 [INFO]  * Restarting with stat
+2025-02-08 01:19:54,430 [WARNING]  * Debugger is active!
+2025-02-08 01:19:54,437 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:20:18,178 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\service.py', reloading
+2025-02-08 01:20:18,636 [INFO]  * Restarting with stat
+2025-02-08 01:20:23,017 [WARNING]  * Debugger is active!
+2025-02-08 01:20:23,023 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:20:46,699 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\review.py', reloading
+2025-02-08 01:20:47,172 [INFO]  * Restarting with stat
+2025-02-08 01:20:51,615 [WARNING]  * Debugger is active!
+2025-02-08 01:20:51,621 [INFO]  * Debugger PIN: 884-527-259
+2025-02-08 01:21:06,065 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\models\\__init__.py', reloading
+2025-02-08 01:21:06,524 [INFO]  * Restarting with stat
+2025-02-08 01:21:11,324 [WARNING]  * Debugger is active!
+2025-02-08 01:21:11,331 [INFO]  * Debugger PIN: 634-602-790
+2025-02-08 01:21:36,803 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-08 01:21:37,249 [INFO]  * Restarting with stat
+2025-02-08 01:21:39,141 [WARNING]  * Debugger is active!
+2025-02-08 01:21:39,146 [INFO]  * Debugger PIN: 634-602-790
+2025-02-08 01:23:12,630 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-08 01:23:12,845 [INFO]  * Restarting with stat
+2025-02-08 01:23:16,931 [WARNING]  * Debugger is active!
+2025-02-08 01:23:16,939 [INFO]  * Debugger PIN: 634-602-790
+2025-02-08 01:23:42,987 [INFO]  * Detected change in 'C:\\Users\\T431S\\Desktop\\p2p-marketplace\\src\\app.py', reloading
+2025-02-08 01:23:43,414 [INFO]  * Restarting with stat
+2025-02-08 01:23:45,382 [WARNING]  * Debugger is active!
+2025-02-08 01:23:45,418 [INFO]  * Debugger PIN: 634-602-790
